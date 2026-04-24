@@ -1,0 +1,17 @@
+# Build output
+Debug/
+Release/
+
+# Compiled artifacts
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# System files
+.DS_Store
+Thumbs.db
